@@ -108,7 +108,8 @@ Output:
 <img width="1901" height="1022" alt="Screenshot 2026-11-28 211528" src="https://github.com/user-attachments/assets/6be1f42f-6a34-4dd7-8913-125c4ce4e5ca" />
 
 
-[Dharika-26011201.ex-2.1 (1).pdf](https://github.com/user-attachments/files/35551361/Dharika-26011201.ex-2.1.1.pdf)
+<img width="1165" height="823" alt="Screenshot 2026-11-28 212059" src="https://github.com/user-attachments/assets/1884d2a3-aa16-44a9-b0da-a0e76c52bdd1" />
+
 
 
 ## RESULT: 
